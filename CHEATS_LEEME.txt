@@ -1,0 +1,55 @@
+Cheats para Naruto RPG 2 (versión JP/ES, código AN2J) en RetroArch
+==================================================================
+
+Qué es este fichero
+-------------------
+NarutoRPG2_cheats.cht es un fichero de trucos (cheats) de RetroArch
+para Naruto RPG 2 en su versión japonesa (AN2J), la misma base que
+usa la traducción al español. Incluye 9 trucos, todos desactivados
+por defecto (enable = false), que debes activar tú al cargarlo:
+
+  - Ryo máximo
+  - EXP máxima tras combate
+  - Todos los personajes
+  - Todos los objetos x99
+  - Sin encuentros aleatorios
+  - HP no disminuye
+  - HP máximo
+  - Chakra no disminuye en combate
+  - Chakra máximo
+
+Estos códigos son SOLO para la versión JP/ES (AN2J). No son válidos
+para la versión USA (ANTE) ni sirven en otras versiones del juego.
+
+Cómo cargarlo en RetroArch
+--------------------------
+1. Abre el juego en RetroArch con el núcleo adecuado para Nintendo DS.
+2. En el juego, abre el menú rápido (Quick Menu), normalmente con F1
+   o con el botón asignado en tu mando.
+3. Entra en Cheats.
+4. Elige Load Cheat File y selecciona este fichero:
+   NarutoRPG2_cheats.cht
+5. En la lista de cheats, activa los que quieras marcar.
+6. Pulsa Apply Changes para que se apliquen.
+7. Vuelve al juego. Algunos trucos solo se notan tras un combate o al
+   abrir el inventario; en Sin encuentros aleatorios, pulsa
+   ABAJO + L + R + A + B para provocar un combate instantáneo.
+
+En melonDS y DeSmuME ya existen ficheros equivalentes
+-----------------------------------------------------
+Para melonDS existe MelonDS_cheats.mch y para DeSmuME
+DeSmuME_cheats.dct, en esta misma carpeta. Esos ficheros contienen
+los mismos trucos en el formato propio de cada emulador, así que
+solo necesitas uno según el emulador que uses: el .cht para
+RetroArch, el .mch para melonDS o el .dct para DeSmuME. No mezcles
+los formatos entre emuladores.
+
+Avisos
+------
+- Los códigos están pensados para la versión JP/ES (AN2J). Si usas
+  otra versión del juego, no funcionarán y pueden dar resultados
+  raros.
+- Prueba los trucos primero en el emulador y, si notas algo extraño,
+  desactívalos desde Cheats y pulsa Apply Changes.
+- Guarda la partida antes de activar trucos como Todos los
+  personajes o Todos los objetos x99, por si quieres volver atrás.

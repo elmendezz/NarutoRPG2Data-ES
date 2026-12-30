@@ -1,6 +1,6 @@
 ぶき=Arma
 ぼうぐ=Armadura
-どうぐ=Objeto
+どうぐ=Obj.
 うる=Vender
 やめる=Salir
 かいふく=Curar
@@ -173,7 +173,7 @@
 よにんめ=Cuarto
 ごにんめ=Quinto
 ナルトとのあいしょう=Química con Naruto
-スタートボタンで|しゅうりょう=Pulsa Start|para continuar
+スタートボタンで|しゅうりょう=Presiona Start|para continuar
 だれがおんせんにはいりますか？$$=Elige quién usará las aguas termales.$$
 の|ナルトとの　あいしょうが　上がった！$$= ¡mejoró su química|con Naruto!$$
 の|ナルトとの　あいしょうが　下がった！$$= ¡empeoró su química|con Naruto!$$
@@ -237,7 +237,7 @@
 <katsuyu>「下忍ランクに　なったぞ！」$$=<katsuyu>¡Ahora eres Genin!$$
 つうしんせつだんちゅうです|しばらくおまちください=Cortando la comunicación. Espera un momento.
 <katsuyu>「しんきろくを　たっせいしたぞ！|よくやったな！」$$=<katsuyu>¡Lograste un nuevo récord!|¡Bien hecho!$$
-おつかれさまでした|Ａボタンで　フィールドにもどります$$=Pulsa el botón A para volver al campo.$$
+おつかれさまでした|Ａボタンで　フィールドにもどります$$=Presiona el botón A para volver al campo.$$
 <katsuyu>「じぶんの　みじゅくさを　みとめるのも|つよさだ！」$$=<katsuyu>¡Admitir tus defectos también|requiere fuerza!$$
 <katsuyu>「これは　ほうしゅうの　アイテムだ|とっておくといい」$$=<katsuyu>Este objeto es una recompensa.|Deberías quedártelo.$$
 <katsuyu>「くみてどうじょうは　いつでもやっている|また　くるといい」$$=<katsuyu>El dojo siempre está abierto.|Vuelve pronto.$$

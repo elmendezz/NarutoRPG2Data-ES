@@ -28,13 +28,13 @@
 <sakura>「ねぇ　ナルト・・・<w5>　いまから　いっしょに|サスケくんの　おみまいにいかない？」=<sakura>Oye, Naruto... ¿Quieres que vayamos a verlo juntos?
 <narrator><instant>　いかない|　いく<0B>=<narrator><instant>　Ahora no.|　Sí, claro que sí.<0B>
 <naruto>「もちろん　いくってばよ！！」=<naruto>¡Sí, claro que sí!
-<sakura>「オッケー！　サスケくんは　|<blue>木ノ葉びょういん<black>の　<blue>びょうしつ<black>に　いるから」=<sakura>¡Vale! Debe estar en el <blue>segundo piso<black> del <blue>Hospital de la Hoja Escondida<black>.
+<sakura>「オッケー！　サスケくんは　|<blue>木ノ葉びょういん<black>の　<blue>びょうしつ<black>に　いるから」=<sakura>¡Sale! Debe estar en el <blue>segundo piso<black> del <blue>Hospital de la Hoja Escondida<black>.
 <sakura>「さっそく　むかいましょ！」=<sakura>¡En marcha!
 <naruto>「ご・・・　ごめん　サクラちゃん！<w5>　オレ|エロ仙人に　うごくなって　いわれてっから」=<naruto>Lo siento muchísimo, Sakura. El Sabio Pervirtido me dijo que me quedara aquí.
 <sakura>「それなら　だいじょうぶ！|自来也さまの　きょかは　とってあるわ」=<sakura>¡No te preocupes por eso!|¡Ya me ha dado su permiso!
 <sakura>「ね！　おみまいに　いこう！」=<sakura>¡Venga! ¡Vamos a ver a Sasuke!
-<narrator><instant>　いく|　いかない<0B>=<narrator><instant>　¡Vale!|　Todavía no.<0B>
-<naruto>「じゃあ　いくってばよ！」=<naruto>¡Vale! ¡Vamos!
+<narrator><instant>　いく|　いかない<0B>=<narrator><instant>　¡Sale!|　Todavía no.<0B>
+<naruto>「じゃあ　いくってばよ！」=<naruto>¡Sale! ¡Vamos!
 <sakura>「サスケくんは　<blue>木ノ葉びょういん<black>の|<blue>びょうしつ<black>に　いるから・・・」=<sakura>Debe estar en el <blue>segundo piso<black> del <blue>Hospital de la Hoja Escondida<black>.
 <sakura>「さっそく　むかいましょ！」=<sakura>¡En marcha, entonces!
 <naruto>「いかないってばよ・・・」=<naruto>No puedo ir...
@@ -44,7 +44,7 @@
 <naruto>「いかないってばよ<w5>・<w5>・<w5>・」=<naruto>De verdad, de verdad que no puedo.<w5>.<w5>.
 <sakura>「きょかは　とってあるって|いってるじゃない！！」=<sakura>¡Y te lo he DICHO DOS VECES, tengo su permiso!
 <sakura>「つべこべいわずに　いくわよ！！」=<sakura>¡Así que deja de poner excusas y en marcha!
-<naruto>「お<w5>・<w5>・<w5>・<w16>　おう」=<naruto>Va-va... vale.
+<naruto>「お<w5>・<w5>・<w5>・<w16>　おう」=<naruto>Va-va... sale.
 <sakura>「サスケくんは　<blue>木ノ葉びょういん<black>の|<blue>びょうしつ<black>に　いるから・・・」=<sakura>Sasuke debe estar en el <blue>segundo piso<black> del <blue>Hospital de la Hoja Escondida<black>.
 <sakura>「さぁ！　いくわよ！」=<sakura>¡En marcha!
 <naruto>「シカマルじゃねーか！？　おまえが|オレのいえに　くるなんて　めずらしーな」=<naruto>¡Vaya, Shikamaru! Es rarísimo que me visites.
@@ -54,7 +54,7 @@
 <naruto>（あのヤロー・・・）=<naruto>(Sasuke, idiota...)
 <shikamaru>「んで　火影さまから　オレに|はつ任務が　くだされた・・・」=<shikamaru>La Hokage me ha asignado una misión...
 <shikamaru>「オレがゆうしゅうだとおもう下忍を|あつめるだけあつめて　サスケをつれもどせと」=<shikamaru>reunir a los mejores Genin que conozco y formar un equipo para ir tras él.
-<naruto>「んで　オレいがいの　ゆうしゅうなやつって|めぼしついてんのか？」=<naruto>Vale, ¿quiénes se unirán además de mí?
+<naruto>「んで　オレいがいの　ゆうしゅうなやつって|めぼしついてんのか？」=<naruto>Sale, ¿quiénes se unirán además de mí?
 <shikamaru>「ああ・・・　チョウジだ」=<shikamaru>Bueno... Choji, para empezar.
 <naruto>「チョ・・・　チョウジ！？|あいつがゆうしゅう！？」=<naruto>¿Choji? ¿Por qué lo elegiste a él?
 <shikamaru>「なっとくしようが　しまいが|とにかくじかんがねェ・・・」=<shikamaru>Intentar explicártelo para que lo entiendas sería un rollo...

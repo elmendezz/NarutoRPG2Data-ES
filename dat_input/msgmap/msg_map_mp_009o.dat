@@ -19,7 +19,7 @@
 <pakkun>「よお！　げんきにしてたか！？」=<pakkun>¿Estás bien??
 <narrator><1312>パックンと　いれかえますか？=<narrator>¿Te llevas a <1312>Pakkun?
 <narrator><1312>パックンと　いれかえます=<narrator><1312>Pakkun se unió a tu grupo.
-<pakkun>「ようがあったら|いつでもはなしかけてくれ！」=<pakkun>Escríbeme la próxima vez que quieras salir, ¿vale?
+<pakkun>「ようがあったら|いつでもはなしかけてくれ！」=<pakkun>Escríbeme la próxima vez que quieras salir, ¿sale?
 <narrator><instant>　はい|　いいえ<0B>=<narrator><instant>　Sí|　No<0B>
 <narrator>れいぞうこの中（なか）の　ぎゅうにゅう・・・|きげんきれてる・・・=<narrator>La leche en el refrigerador... ya venció...
 <narrator><130b>カップラーメンを　みつけた！=<narrator>¡Encontraste <130b>Ramen instantáneo!

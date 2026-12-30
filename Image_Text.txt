@@ -140,7 +140,7 @@ sys\obj\sys_ob_f_000.png
 	やめる=Salir#where is this used?
 	
 title\botan.png
-	スタートボタンをおしてください=Pulsa Start
+	スタートボタンをおしてください=Presiona Start
 	
 title\t_cp.png
 	 ©岸本斉史 スコット／集英社・テレビ東京・ぴえろ=Masashi Kishimoto Scott/Shueisha, TV Tokyo, Pierrot
