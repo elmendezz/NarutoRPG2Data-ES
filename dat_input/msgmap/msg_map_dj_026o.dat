@@ -1,9 +1,9 @@
 <narrator>「ダミーメッセージ」=
-<narrator>「ふ～・・・　ここは　いちめん　どくだらけで|あるくのが　たいへんだなァ・・・」=<narrator>*Sigh...* I can't walk back cuz of the poison...
-<narrator>「じつは　マンダっていうやつの　入よくけんを|みつけたんだ・・・」=<narrator>I happen to have with me this rare and valuable Bath Ticket for Manda...
-<narrator>「１５００００両で　かわないかい？」=<narrator>And it could be all yours for the low price of 150000 Ryo! Do we have a deal?
-<narrator><instant>　かわない|　かう<0B>=<narrator>　Maybe later.|　That's cheap enough.<0B>
-<narrator>「そうか・・・　わかったよ！　オレは　いつでも|ここにいるから　ほしくなったらはなしかけてくれ！」=<narrator>Oh, I see... I'll be here for a while, so make sure to come back later!
-<narrator>「う～ん・・・　おかねが　たらないみたいだ|おかねがたまったら　はなしかけてくれ！」=<narrator>Whoa there, buddy, you wouldn't wanna cheat little old me now, do you?
-<narrator><130e>マンダの入よくけんを　てにいれた！<sound04>=<narrator>Obtained <130e>Manda's Bath Ticket!<sound04>
-<narrator>「たいせつに　つかってくれ！」=<narrator>Don't go destroying any villages now!
+<narrator>「ふ～・・・　ここは　いちめん　どくだらけで|あるくのが　たいへんだなァ・・・」=<narrator>*Suspiro...* No puedo volver caminando por el veneno...
+<narrator>「じつは　マンダっていうやつの　入よくけんを|みつけたんだ・・・」=<narrator>Resulta que tengo conmigo este raro y valioso Bath Ticket para Manda...
+<narrator>「１５００００両で　かわないかい？」=<narrator>¡Y podría ser tuyo por el bajo precio de 150000 Ryo! ¿Trato hecho?
+<narrator><instant>　かわない|　かう<0B>=<narrator>　Quizá después.|　Es bastante barato.<0B>
+<narrator>「そうか・・・　わかったよ！　オレは　いつでも|ここにいるから　ほしくなったらはなしかけてくれ！」=<narrator>Ah, ya veo... Estaré aquí un rato, así que asegúrate de volver después.
+<narrator>「う～ん・・・　おかねが　たらないみたいだ|おかねがたまったら　はなしかけてくれ！」=<narrator>Espera, amigo, no querrás engañar a este viejo, ¿verdad?
+<narrator><130e>マンダの入よくけんを　てにいれた！<sound04>=<narrator>¡Obtuviste <130e>Bath Ticket de Manda!<sound04>
+<narrator>「たいせつに　つかってくれ！」=<narrator>¡No vayas a destruir aldeas ahora!

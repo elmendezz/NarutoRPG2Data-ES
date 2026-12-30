@@ -1,90 +1,90 @@
 ﻿*************************************************************************
 *                                                                       *
 *                    Naruto RPG 2: Chidori vs. Rasengan                 *
-*                      Unlock all Characters Patch v1.0                 *
-*                    By the Anime Game Translations Team                *
+*          Parche para desbloquear a todos los personajes v1.0          *
+*                    Por el Anime Game Translations Team                *
 *                                                                       *
 *************************************************************************
 
-Thank you for downloading this hack of Naruto RPG 2: Chidori vs. Rasengan!
+¡Gracias por descargar este hack de Naruto RPG 2: Chidori vs. Rasengan!
 
-This hack is designed to remove the need to use Wi-Fi to unlock certain characters. It does not change the text of the game.
+Este hack está diseñado para eliminar la necesidad de usar Wi-Fi para desbloquear a ciertos personajes. No cambia el texto del juego.
 
-If you are looking for the English translation patch, please visit ***ADD LINK***
+Si buscas el parche de traducción al español, visita ***ADD LINK***
 
-If you are already using the English patch, you do not need to apply this hack. 
-
-                   *****************************************
-                   *           Table of Contents           *
-                   *****************************************
-
-  I.   Obtaining the Characters
-  II.  Patching Instructions 
-  III. Closing
+Si ya estás usando el parche en español, no necesitas aplicar este hack. 
 
                    *****************************************
-                   *      I. Obtaining the Characters      *
+                   *                  Índice               *
                    *****************************************
 
-Below are instructions on how to use this hack to obtain the Wi-Fi unlockable characters. For instructions on how to apply this hack to the game, please scroll down to "Patching Instructions".
-
-- Obtain Kakashi & Jiraiya: Talk to Anko at the Main Arena (とうぎじょう) at any point in the game. She will give you Kakashi and Jiraiya's Ninja Tags (忍しきふだ), which can be used from the inventory once the game has been cleared.
-
-- Obtain Ino & Hinata: To obtain these characters, you need to acquire the Ninja Flower: Valeriana (しのびばな・ハナシノブ) from a chest in the Land of Fire Border. Then, give the flower to either Ino OR Hinata at the Leaf Village in exchange for their Ninja Tag. Use the Tag to recruit the character, then talk to Konohamaru on the rooftop of the Ninja Academy. He will provide you with another flower which can be used to recruit the second character. (If you have not yet obtained the flower/used the first Ninja Tag, you will not receive anything.)
-
-- Obtain Shino & Tenten: To obtain these characters, you need to acquire the Secret Ninjutsu Catalog (木ノ葉ひでん忍術ずかん) from a chest in Orochimaru's Hideout. Then, follow the steps above, substituting the Flower for the Catalog, and Ino/Hinata for Shino/Tenten.
+  I.   Obtener los personajes
+  II.  Instrucciones para aplicar el parche 
+  III. Cierre
 
                    *****************************************
-                   *       II. Patching Instructions       *
+                   *      I. Obtener los personajes        *
                    *****************************************
 
-If this is your first time patching a game, we recommend taking a quick look at our beginner's guide before continuing. https://agtteam.tumblr.com/beginnersguide
+A continuación encontrarás instrucciones sobre cómo usar este hack para obtener los personajes desbloqueables por Wi-Fi. Para saber cómo aplicar este hack al juego, desplázate hasta "Instrucciones para aplicar el parche".
 
-You can either patch the game online, or locally by downloading an additional piece of software. Note that you cannot apply this patch onto the original game cartridge.
+- Obtener a Kakashi y Jiraiya: habla con Anko en la Arena Principal (とうぎじょう) en cualquier momento del juego. Te dará las Ninja Tags de Kakashi y Jiraiya (忍しきふだ), que podrán usarse desde el inventario una vez terminado el juego.
+
+- Obtener a Ino y Hinata: para obtener a estos personajes, debes conseguir la Ninja Flower: Valeriana (しのびばな・ハナシノブ) en un cofre en la Frontera de la Tierra del Fuego. Luego, entrega la flor a Ino O a Hinata en la Aldea de la Hoja a cambio de su Ninja Tag. Usa la Tag para reclutar al personaje y luego habla con Konohamaru en la azotea de la Academia Ninja. Te dará otra flor que podrás usar para reclutar al segundo personaje. (Si aún no has obtenido la flor ni usado la primera Ninja Tag, no recibirás nada.)
+
+- Obtener a Shino y Tenten: para obtener a estos personajes, debes conseguir el Secret Ninjutsu Catalog (木ノ葉ひでん忍術ずかん) en un cofre en el Escondite de Orochimaru. Luego, sigue los pasos anteriores, sustituyendo la Flower por el Catalog, e Ino/Hinata por Shino/Tenten.
+
+                   *****************************************
+                   *      II. Instrucciones del parche     *
+                   *****************************************
+
+Si es tu primera vez aplicando un parche a un juego, te recomendamos echar un vistazo rápido a nuestra guía para principiantes antes de continuar. https://agtteam.tumblr.com/beginnersguide
+
+Puedes aplicar el parche en línea o localmente descargando un programa adicional. Ten en cuenta que no puedes aplicar este parche sobre el cartucho original del juego.
 
                          ============================
-                                ONLINE METHOD        
+                                MÉTODO EN LÍNEA        
                          ============================
 
--Visit https://www.romhacking.net/patch/
+-Visita https://www.romhacking.net/patch/
 
--For the "ROM File", upload your copy of the unpatched game as an '.nds' filetype.
-  (This should show you a CRC32 value of 73913b7b. If not, please check the file you have uploaded and make sure it’s not a .zip/.7z/.rar file etc., and that the game has not already been patched.)
+-Para el campo "ROM File", sube tu copia del juego sin parchear como archivo de tipo '.nds'.
+  (Debería mostrarte un valor CRC32 de 73913b7b. Si no es así, comprueba el archivo que has subido y asegúrate de que no sea un archivo .zip/.7z/.rar, etc., y de que el juego no haya sido parcheado todavía.)
 
--For the "Patch file" choose the 'RPG2_AllCharsPatch.xdelta' file.
+-Para el campo "Patch file", elige el archivo 'RPG2_AllCharsPatch.xdelta'.
 
--Click "Apply Patch", and wait for the download to complete. You should now have a patched copy of the ROM, labelled '-input source- (patched)'. If you are unsure how to use this file, please continue down to "Running the Game".
+-Pulsa "Apply Patch" y espera a que termine la descarga. Ahora deberías tener una copia parcheada de la ROM, etiquetada como '-input source- (patched)'. Si no sabes cómo usar este archivo, continúa hasta "Ejecutar el juego".
 
-*If you have an account at ROMhacking.net, you can also apply the patch online from its download page. First, navigate to "Patch Online NOW!" under the 'Links' header (only visible to registered users).
+*Si tienes una cuenta en ROMhacking.net, también puedes aplicar el parche en línea desde su página de descarga. Primero, ve a "Patch Online NOW!" bajo el encabezado 'Links' (solo visible para usuarios registrados).
 
                          ===========================
-                               SOFTWARE METHOD      
+                               MÉTODO CON PROGRAMA      
                          ===========================
 
--Download DeltaPatcher from https://www.romhacking.net/utilities/704/
+-Descarga DeltaPatcher desde https://www.romhacking.net/utilities/704/
 
--Extract the file, and run either DeltaPatcher or DeltaPatcherLite.
+-Extrae el archivo y ejecuta DeltaPatcher o DeltaPatcherLite.
 
--'Original file' should be your copy of the ROM as an '.nds' filetype.
+-El campo 'Original file' debe ser tu copia de la ROM como archivo de tipo '.nds'.
 
--For 'XDelta patch', choose the 'RPG2_AllCharsPatch.xdelta' file.
+-Para 'XDelta patch', elige el archivo 'RPG2_AllCharsPatch.xdelta'.
 
--Hit apply patch, and you're good to go!
+-Pulsa aplicar parche, ¡y listo!
 
-*Note that this will overwrite your original file. If you'd like to keep a copy of it instead, change the settings by clicking the cog icon, and tick "Backup original file". This will create a new '--PATCHED.nds' file instead.
+*Ten en cuenta que esto sobrescribirá tu archivo original. Si prefieres conservar una copia, cambia los ajustes pulsando el icono de engranaje y marca "Backup original file". Esto creará en su lugar un nuevo archivo '--PATCHED.nds'.
 
 
                    *****************************************
-                   *              IV. Closing              *
+                   *              IV. Cierre               *
                    *****************************************
 
-Join our discord server to send us your questions, check out our other projects or even lend a hand in our mission to bring more anime games to the English-speaking fandom!
+Únete a nuestro servidor de Discord para enviarnos tus preguntas, echar un vistazo a nuestros otros proyectos o incluso echar una mano en nuestra misión de llevar más juegos de anime a la comunidad hispanohablante.
 https://discord.com/invite/UUF7Zbm
 
-We hope you enjoy!
+¡Esperamos que lo disfrutes!
 
                          ===========================
-                                HACK CREDITS       
+                                HACK CREDITS        
                          ===========================
 
 =Hacking=

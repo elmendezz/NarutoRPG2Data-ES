@@ -1,5 +1,5 @@
 <narrator>「ダミーメッセージ」=
-<shizune>「おかえりなさい　ナルトくん！|そろそろ　ねますか？」=<shizune>Welcome back, Naruto. Would you like to turn in for the night?
-<narrator><instant>　もうねる|　まだねない<0B>=<narrator><instant>　I'm beat!|　Not yet...<0B>
-<naruto>「オレってば　まだねないってばよ・・・」=<naruto>I think I'm gonna stay up for a while longer...
-<shizune>「そうですか・・・　<w48>わかりました|ねたくなったら　はなしかけてくださいね」=<shizune>Very well then.<w48> Please come back here when you're done.
+<shizune>「おかえりなさい　ナルトくん！|そろそろ　ねますか？」=<shizune>Bienvenido de nuevo, Naruto. ¿Quieres ir a dormir ya?
+<narrator><instant>　もうねる|　まだねない<0B>=<narrator><instant>　¡Estoy agotado!|　Todavía no...<0B>
+<naruto>「オレってば　まだねないってばよ・・・」=<naruto>Creo que me quedaré despierto un rato más...
+<shizune>「そうですか・・・　<w48>わかりました|ねたくなったら　はなしかけてくださいね」=<shizune>Muy bien entonces.<w48> Vuelve cuando termines, por favor.

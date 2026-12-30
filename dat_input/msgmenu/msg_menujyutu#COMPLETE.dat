@@ -1,6 +1,6 @@
-<instant>だれの　じゅつを　つかいますか？$$=<instant>Select who will use jutsu.$$
-<instant>だれに　じゅつを　つかいますか？$$=<instant>Select jutsu target.$$
-<instant>チャクラが　たりない！$$=<instant>Not enough chakra!$$
-<instant>つかえる　じゅつが　ありません$$=<instant>No jutsu available.$$
-<instant>とくに　こうかが　ない！$$=<instant>No effect!!$$
-<instant>ここでは　つかえません！$$=<instant>Cannot be used here!$$
+<instant>だれの　じゅつを　つかいますか？$$=<instant>Elige quién usará el jutsu.$$
+<instant>だれに　じゅつを　つかいますか？$$=<instant>Elige el objetivo del jutsu.$$
+<instant>チャクラが　たりない！$$=<instant>¡Chakra insuficiente!$$
+<instant>つかえる　じゅつが　ありません$$=<instant>No hay jutsu disponible.$$
+<instant>とくに　こうかが　ない！$$=<instant>¡Sin efecto!!$$
+<instant>ここでは　つかえません！$$=<instant>¡No se puede usar aquí!$$

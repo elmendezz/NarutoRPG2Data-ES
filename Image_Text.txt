@@ -1,55 +1,55 @@
 ﻿map\dj_000
 	Shop signs
-		あほ茶=Aho Tea#done - ported from POTN1
+		あほ茶=Té Aho#done - ported from POTN1
 		花 やまなか＝Yamanaka Flowers#not translated in either game	
-		栗=Chestnut#not translated in either game
-		甘栗甘=Sweet Chestnuts#not translated in either game
-		武✧防=Arms & Guards#done - ported icons from POTN1
+		栗=Castaña#not translated in either game
+		甘栗甘=Castañas dulces#not translated in either game
+		武✧防=Armas y defensa#done - ported icons from POTN1
 		一楽=Ichiraku
-		ラーメン一楽=Ichiraku Ramen#not translated in either game
-		忍忍=Endurance (lit translation - 忍 comes from 忍び=Ninja)#not translated in either game – Could translate as “Items”?
+		ラーメン一楽=Ramen Ichiraku#not translated in either game
+		忍忍=Resistencia (traducción literal: 忍 viene de 忍び=Ninja)#not translated in either game – Could translate as “Items”?
 		
 	Gate – leave as-is?
 		忍忍
 		あん
 
 	Street signs
-		木ノ葉茶通り=Hidden Leaf Village Flower Street#not translated in either game
-		木ノ葉茶通り=Hidden Leaf Village Tea Street#not translated in either game
+		木ノ葉茶通り=Calle de las Flores de la Aldea de la Hoja Oculta#not translated in either game
+		木ノ葉茶通り=Calle del Té de la Aldea de la Hoja Oculta#not translated in either game
 	
 map\dj_00e
 	五両=5 Ryo#not translated in either game - could leave as-is or remove
 
 map\dj_001
-	近日公=Coming/Showing soon#not translated in either game
+	近日公=Próximamente#not translated in either game
 	イチャパラ=Make-Out Paradise#not translated in either game
-	ゆ=Onsen#could substitute for more typical symbol of a bath with three lines of steam
+	ゆ=Aguas termales#could substitute for more typical symbol of a bath with three lines of steam
 	
 map\dj_01b – POTN2 only
 Images not translated in POTN2
-	短冊街=Tanzaku Town
+	短冊街=Pueblo Tanzaku
 	阿?#can’t read the second kanji, but I’m pretty sure this sign exists in other games
 
-	おでんや=Oden shop#oden is a type of hot pot dish
+	おでんや=Tienda de oden#oden is a type of hot pot dish
 	百楽●＝Hyaku Raku#100 raku - a play on ichi raku which is 1 raku
-	栗=Chestnut
-	甘栗甘=Sweet Chestnuts
-	2号店=Second Store#Tanzaku Branch?
+	栗=Castaña
+	甘栗甘=Castañas dulces
+	2号店=Segunda tienda#Tanzaku Branch?
 
 Images translated in POTN2#done
-	民宿=Inn
-	宝くじ=Lucky Draw
-	大当たり！=Win Big!
-	大入=Big Win
-	丁半=Dice Hall
+	民宿=Posada
+	宝くじ=Sorteo de la suerte
+	大当たり！=¡Premio mayor!
+	大入=Gran premio
+	丁半=Sala de dados
 	ぱちんこ=Pachinko
 
 map\dj_002
-	木ノ葉病院=Hidden Leaf Village Hospital#side post & green sign. Neither translated in POTN1, green sign translated in POTN2
-	医=Healing#translated in POTN2. Maybe just leave as-is?
-	火=Fire#as above
+	木ノ葉病院=Hospital de la Aldea de la Hoja Oculta#side post & green sign. Neither translated in POTN1, green sign translated in POTN2
+	医=Curación#translated in POTN2. Maybe just leave as-is?
+	火=Fuego#as above
 	忍=Shinobi#as above
-	忍者アカデミー=(Ninja) Academy#done – ported from POTN1
+	忍者アカデミー=Academia Ninja#done – ported from POTN1
 	
 map\dj_003#done
 	Same as dj_000 with an inverted palette
@@ -58,61 +58,61 @@ map\dj_004
 	Same as dj_001 with an inverted palette
 
 map\mp_000#done - ported icons from POTN1
-	武✧防=Arms & Guards
+	武✧防=Armas y defensa
 
 map\mp_00a - Naruto's house. Both games use the same translated graphics. They're done horizontally so don't look great, but we could keep them for consistency.
-	あるのみ 修業=TRAIN EFFORT#done – Ported from POT1
-	打倒サスケ！！=(Beat) Sasuke!!!#done – Ported from POT1
+	あるのみ 修業=ENTRENAR CON ESFUERZO#done – Ported from POT1
+	打倒サスケ！！=¡(Derrotar) a Sasuke!!!#done – Ported from POT1
 	
 map\mp_00c Sasuke's House - POTN2 only. Not translated
-	超絶=Excellence
-	岸本弾力=Kishimoto's Resilience
-	伊達者=Gallant
+	超絶=Excelencia
+	岸本弾力=Resiliencia de Kishimoto
+	伊達者=Valentía
 	
 map\mp_00d
-	医=Healing#just leave as-is?
+	医=Curación#just leave as-is?
 
 map\mp_00e
-	医=Healing#just leave as-is?
+	医=Curación#just leave as-is?
 
 map\mp_001
-	忍忍=Endurance#not translated in either game – Could translate as “Items”?
-	道具=Items#done – Ported from POT1
-	兵糧丸=Food Pills#not translated in either game
+	忍忍=Resistencia#not translated in either game – Could translate as “Items”?
+	道具=Objetos#done – Ported from POT1
+	兵糧丸=Píldoras de comida#not translated in either game
 	
 map\mp_01a
-	依頼受付所=Mission Reception#translated in both games by widening the sign
+	依頼受付所=Recepción de misiones#translated in both games by widening the sign
 	
 map\mp_01b
-	未巳=Ram and Snake#not translated in either game - jutsu hand signs?
+	未巳=Carnero y Serpiente#not translated in either game - jutsu hand signs?
 
 map\mp_01c#done - ported from POTN1
-	任務受付こちらまで=Mission Reception
-	皆さんガンバ=Good luck
+	任務受付こちらまで=Recepción de misiones
+	皆さんガンバ=Buena suerte
 	
 map\mp_01f
 	忍=Shinobi#Leave as-is?
-	壱=No. 1
+	壱=Núm. 1
 	
 map\mp_02a
-	街宿=Inn#not translated in either game - change to "Welcome"?
+	街宿=Posada#not translated in either game - change to "Welcome"?
 	
 map\mp_004
-	甘栗甘=Sweet Chestnuts#not translated in either game
+	甘栗甘=Castañas dulces#not translated in either game
 	
 map\mp_005
-	ラーメン一楽=Ichiraku Ramen#not translated in either game
+	ラーメン一楽=Ramen Ichiraku#not translated in either game
 
 map\mp_006
-	あほ茶=Aho Tea#done
+	あほ茶=Té Aho#done
 	
 map\mp_018 Hokage's House - not translated in either game
 	火影=Hokage
-	人=Person
-	心=Heart
+	人=Persona
+	心=Corazón
 	
 map\mp_019
-	封=Seal#not translated in either game
+	封=Sello#not translated in either game
 	
 map\mp_021
 	忍=Shinobi#Leave as-is?
@@ -126,21 +126,21 @@ sys\obj\sys_ob_b_000.png
 sys\obj\sys_ob_c_000.png
 	Formation - needs cropping to Form
 	Weapon - needs squishing
-	こうせい=Config#qc
-	おんせん=Onsen
-	あずかいりしょ=Storage#qc
-	かくとくアイテム=Items gained#where is this used?
-	つうしんたいせん=VS Battle
+	こうせい=Configuración#qc
+	おんせん=Aguas termales
+	あずかいりしょ=Almacenamiento#qc
+	かくとくアイテム=Objetos obtenidos#where is this used?
+	つうしんたいせん=Combate VS
 	くみて=Kumite
 	ひかえ=Alt.
-	せんとうランク=Battle Rank
-	かくとくメンバー=Members gained#where is this used?
+	せんとうランク=Rango de combate
+	かくとくメンバー=Miembros obtenidos#where is this used?
 
 sys\obj\sys_ob_f_000.png
-	やめる=Quit#where is this used?
+	やめる=Salir#where is this used?
 	
 title\botan.png
-	スタートボタンをおしてください=Press Start
+	スタートボタンをおしてください=Pulsa Start
 	
 title\t_cp.png
 	 ©岸本斉史 スコット／集英社・テレビ東京・ぴえろ=Masashi Kishimoto Scott/Shueisha, TV Tokyo, Pierrot
@@ -148,5 +148,5 @@ title\t_cp.png
 	 In both games, this is translated as "Naruto © 2002 Masashi Kishimoto" "Game and software © 2005 TOMY"
 
 title\tl_rpg.png
-	ナルトＲＰＧ=Path of the Ninja 2 International/European Version# or maybe 1.5?
+	ナルトＲＰＧ=Path of the Ninja 2, versión internacional/europea# or maybe 1.5?
 	千鳥VS螺旋丸#remove subtitle?

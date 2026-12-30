@@ -1,90 +1,90 @@
 ﻿*************************************************************************
 *                                                                       *
 *                    Naruto RPG 2: Chidori vs. Rasengan                 *
-*                       English Translation Patch v1.0                  *
-*                    By the Anime Game Translations Team                *
+*                 Parche de traducción al español v1.0                  *
+*                    Por el Anime Game Translations Team                *
 *                                                                       *
 *************************************************************************
 
-Thank you for downloading this English patch of Naruto: Path of the Avenger (Naruto RPG 2: Chidori vs. Rasengan) for the Nintendo DS!
+¡Gracias por descargar este parche en español de Naruto: Path of the Avenger (Naruto RPG 2: Chidori vs. Rasengan) para Nintendo DS!
 
-This patch comes in two versions:
-* RPG2Patch_JPNvoice, which contains the original Japanese audio
-* RPG2Patch_ENGvoice, which replaces the spoken dialogue with the English dub cast
+Este parche viene en dos versiones:
+* RPG2Patch_JPNvoice, que contiene el audio original en japonés
+* RPG2Patch_ENGvoice, que sustituye los diálogos hablados por el reparto del doblaje en inglés
 
-Please choose only ONE version to apply.
-
-                   *****************************************
-                   *           Table of Contents           *
-                   *****************************************
-
-  I.   Patching Instructions
-  II.  Running the Game
-  III.  Notes
-  IV. Closing
+Elige solo UNA versión para aplicar.
 
                    *****************************************
-                   *       I. Patching Instructions        *
+                   *                  Índice               *
                    *****************************************
 
-If this is your first time patching a game, we recommend taking a quick look at our beginner's guide before continuing. https://agtteam.tumblr.com/beginnersguide
+  I.   Instrucciones para aplicar el parche
+  II.  Ejecutar el juego
+  III. Notas
+  IV. Cierre
 
-Before you can play the translation, you'll need to patch the game using a legal copy of the ROM, which you must supply yourself. (Note that you cannot patch the translation onto the original game cartridge.)
+                   *****************************************
+                   *      I. Instrucciones del parche      *
+                   *****************************************
 
-You can either patch the game online, or locally by downloading an additional piece of software.
+Si es tu primera vez aplicando un parche a un juego, te recomendamos echar un vistazo rápido a nuestra guía para principiantes antes de continuar. https://agtteam.tumblr.com/beginnersguide
+
+Antes de poder jugar la traducción, deberás aplicar el parche al juego usando una copia legal de la ROM, que debes aportar tú mismo. (Ten en cuenta que no puedes aplicar la traducción sobre el cartucho original del juego.)
+
+Puedes aplicar el parche en línea o localmente descargando un programa adicional.
 
                          ============================
-                                ONLINE METHOD        
+                                MÉTODO EN LÍNEA        
                          ============================
 
--Visit https://www.romhacking.net/patch/
+-Visita https://www.romhacking.net/patch/
 
--For the "ROM File", upload your copy of the unpatched game as an '.nds' filetype.
-  (This should show you a CRC32 value of 73913b7b. If not, please check the file you have uploaded and make sure it's not a .zip/.7z/.rar file etc., and that the game has not already been patched.)
+-Para el campo "ROM File", sube tu copia del juego sin parchear como archivo de tipo '.nds'.
+  (Debería mostrarte un valor CRC32 de 73913b7b. Si no es así, comprueba el archivo que has subido y asegúrate de que no sea un archivo .zip/.7z/.rar, etc., y de que el juego no haya sido parcheado todavía.)
 
--For the "Patch file", upload your chosen version of the 'RPG2Patch_***voice.xdelta' patch.
+-Para el campo "Patch file", sube la versión que hayas elegido del parche 'RPG2Patch_***voice.xdelta'.
 
--Click "Apply Patch", and wait for the download to complete. You should now have a patched copy of the ROM, labelled '-input source- (patched)'. If you are unsure how to use this file, please continue down to "Running the Game".
+-Pulsa "Apply Patch" y espera a que termine la descarga. Ahora deberías tener una copia parcheada de la ROM, etiquetada como '-input source- (patched)'. Si no sabes cómo usar este archivo, continúa hasta "Ejecutar el juego".
 
-*If you have an account at ROMhacking.net, you can also apply the patch online from its download page. First, navigate to "Patch Online NOW!" under the 'Links' header (only visible to registered users). Then follow the above steps, choosing which patch you'd like to apply from the dropdown menu.
+*Si tienes una cuenta en ROMhacking.net, también puedes aplicar el parche en línea desde su página de descarga. Primero, ve a "Patch Online NOW!" bajo el encabezado 'Links' (solo visible para usuarios registrados). Luego sigue los pasos anteriores, eligiendo el parche que quieras aplicar en el menú desplegable.
 
                          ===========================
-                               SOFTWARE METHOD      
+                               MÉTODO CON PROGRAMA      
                          ===========================
 
--Download DeltaPatcher from https://www.romhacking.net/utilities/704/
+-Descarga DeltaPatcher desde https://www.romhacking.net/utilities/704/
 
--Extract the file, and run either DeltaPatcher or DeltaPatcherLite.
+-Extrae el archivo y ejecuta DeltaPatcher o DeltaPatcherLite.
 
--'Original file' should be your copy of the ROM as an '.nds' filetype.
+-El campo 'Original file' debe ser tu copia de la ROM como archivo de tipo '.nds'.
 
--For 'XDelta patch', choose your preferred audio option of the two 'RPG2Patch_***voice.xdelta' files.
+-Para 'XDelta patch', elige tu opción de audio preferida entre los dos archivos 'RPG2Patch_***voice.xdelta'.
 
--Hit apply patch, and you're good to go!
+-Pulsa aplicar parche, ¡y listo!
 
-*Note that this will overwrite your original file. If you'd like to keep a copy of it instead, change the settings by clicking the cog icon, and tick "Backup original file". This will create a new '--PATCHED.nds' file instead.
+*Ten en cuenta que esto sobrescribirá tu archivo original. Si prefieres conservar una copia, cambia los ajustes pulsando el icono de engranaje y marca "Backup original file". Esto creará en su lugar un nuevo archivo '--PATCHED.nds'.
 
                    *****************************************
-                   *         II. Running the Game          *
+                   *         II. Ejecutar el juego         *
                    *****************************************
 
-You can play the patched game on the hardware or emulator of your choice.
+Puedes jugar al juego parcheado en el dispositivo o emulador que prefieras.
 
                          ===========================
-                                 ON HARDWARE        
+                                 EN CONSOLA        
                          ===========================
 
-To play the game on the original NDS/DS Lite, you will need to purchase an extra piece of hardware called a flashcart (alt. flashcard), which looks like a DS game cartridge and includes a slot for a MicroSD card. There are also carts compatible with the DSi and 2/3DS models, so please look before you buy.
+Para jugar al juego en la Nintendo DS/DS Lite original, necesitarás comprar un hardware adicional llamado cartucho flash (flashcart, también llamado flashcard), que tiene el aspecto de un cartucho de juego de DS e incluye una ranura para una tarjeta MicroSD. También hay cartuchos compatibles con los modelos DSi y 2/3DS, así que infórmate bien antes de comprar.
 
-Alternatively, if you own a DSi or 2/3DS, you have the option of installing custom firmware (CFW) and a DS Game Forwarder such as TWiLight Menu++ to load DS games directly from your console's internal SD card.
+Asimismo, si tienes una DSi o una 2/3DS, puedes instalar firmware personalizado (CFW) y un DS Game Forwarder como TWiLight Menu++ para cargar juegos de DS directamente desde la tarjeta SD interna de tu consola.
 
-See https://dsi.cfw.guide/ (DSi) or https://3ds.hacks.guide/ (2/3DS) for more information and instructions.
+Consulta https://dsi.cfw.guide/ (DSi) o https://3ds.hacks.guide/ (2/3DS) para obtener más información e instrucciones.
 
                          ===========================
-                                 VIA EMULATOR       
+                                 CON UN EMULADOR       
                          ===========================
 
-DS emulators are available on a range of hardware, including PC, mobile and other game consoles. See below for a list of the most popular recommended emulators.
+Hay emuladores de DS disponibles para una gran variedad de dispositivos, como PC, móviles y otras consolas. Consulta abajo la lista de los emuladores recomendados más populares.
 
 Windows 7+, Mac OS, Linux, Steam Deck - MelonDS
 
@@ -92,54 +92,54 @@ Android – DraStic
 
 iOS - RetroArch
 
-Nintendo Switch – MelonDS (You will need to install custom firmware on a compatible Switch first.)
+Nintendo Switch – MelonDS (Necesitarás instalar primero firmware personalizado en una Switch compatible.)
 
 
                    *****************************************
-                   *               III. Notes              *
+                   *               III. Notas              *
                    *****************************************
 
-=CHEATS=
-The patch comes with two translated cheats files ready to be used with the emulators MelonDS or DeSmuME if so desired (MelonDS_cheats.mch and DeSmuME_cheats.dct respectively). The codes can also be used with other emulators/flashcarts, however may require you to do some additional setup first. Please consult a guide relating to your specific software for instructions on what to do.
+=TRUCOS=
+El parche incluye dos archivos de trucos traducidos listos para usar con los emuladores MelonDS o DeSmuME si así lo deseas (MelonDS_cheats.mch y DeSmuME_cheats.dct, respectivamente). Los códigos también pueden usarse con otros emuladores/cartuchos flash, aunque es posible que primero debas hacer alguna configuración adicional. Consulta una guía específica para tu software para saber cómo hacerlo.
 
 
-=NAME CHANGES=
-Due to space limitations, some jutsu/item names had to be cut down so do not match their Path of the Ninja counterparts. This is unlikely to be changed in future versions.
+=CAMBIOS DE NOMBRES=
+Debido a las limitaciones de espacio, algunos nombres de jutsu y objetos tuvieron que abreviarse, por lo que no coinciden con sus equivalentes en Path of the Ninja. Es poco probable que esto cambie en futuras versiones.
 
 
 =RETROACHIEVEMENTS=
-A set of RetroAchievements (for use with compatible emulators) has been created by team member LaytonLoztew and can be found at https://retroachievements.org/game/15481 
+Un conjunto de RetroAchievements (para usar con emuladores compatibles) ha sido creado por el miembro del equipo LaytonLoztew y puede encontrarse en https://retroachievements.org/game/15481 
 
-For a list of compatible emulators, please visit https://retroachievements.org/download.php
-
-
-=UNLOCK ALL CHARACTERS=
-Some characters in the game require Wi-Fi to unlock. One workaround is to use the "Unlock all characters" cheat code provided in the translated cheat files. 
-
-This cheat code will instantly unlock all characters. Due to the potential for bugs/crashes, we do not advise using it before clearing the game.
-
-For those who want to unlock all characters manually/without cheats (for RetroAchievements, etc.), a second workaround has been created:
-
-- Obtain Kakashi & Jiraiya: Talk to Anko at the Main Arena at any point in the game. She will give you Kakashi and Jiraiya's Ninja Tags, which can be used from the inventory once the game has been cleared.
-
-- Obtain Ino & Hinata: To obtain these characters, you need to acquire the Ninja Flower: Valeriana from a chest in the Land of Fire Border. Then, give the flower to either Ino OR Hinata at the Leaf Village in exchange for their Ninja Tag. Use the Tag to recruit the character, then talk to Konohamaru on the rooftop of the Ninja Academy. He will provide you with another flower which can be used to recruit the second character. (If you have not yet obtained the flower/used the first Ninja Tag, you will not receive anything.)
-
-- Obtain Shino & Tenten: To obtain these characters, you need to acquire the Secret Ninjutsu Catalog from a chest in Orochimaru's Hideout. Then, follow the steps above, substituting the Flower for the Catalog, and Ino/Hinata for Shino/Tenten.
-
-A ROM hack allowing this workaround to be used without changing the language of the game is also available and can be download from ROMhacking.net.
+Para ver una lista de emuladores compatibles, visita https://retroachievements.org/download.php
 
 
-=NINJA ACADEMY MESSAGES=
-In the original game, messages from Japanese fans could be found spread throughout the Ninja Academy. Rather than translate these directly, we used the opportunity to ask members of our Discord server to submit their own messages, which can be read by interacting with the blue scrolls hanging on the walls in various rooms.
+=DESBLOQUEAR TODOS LOS PERSONAJES=
+Algunos personajes del juego requieren Wi-Fi para desbloquearse. Una alternativa es usar el código de truco "Unlock all characters" incluido en los archivos de trucos traducidos. 
+
+Este código desbloqueará al instante a todos los personajes. Debido a la posibilidad de errores o bloqueos, no recomendamos usarlo antes de terminar el juego.
+
+Para quienes quieran desbloquear a todos los personajes manualmente o sin trucos (para RetroAchievements, etc.), se ha creado una segunda alternativa:
+
+- Obtener a Kakashi y Jiraiya: habla con Anko en la Arena Principal en cualquier momento del juego. Te dará las Ninja Tags de Kakashi y Jiraiya, que podrán usarse desde el inventario una vez terminado el juego.
+
+- Obtener a Ino y Hinata: para obtener a estos personajes, debes conseguir la Ninja Flower: Valeriana en un cofre en la Frontera de la Tierra del Fuego. Luego, entrega la flor a Ino O a Hinata en la Aldea de la Hoja a cambio de su Ninja Tag. Usa la Tag para reclutar al personaje y luego habla con Konohamaru en la azotea de la Academia Ninja. Te dará otra flor que podrás usar para reclutar al segundo personaje. (Si aún no has obtenido la flor ni usado la primera Ninja Tag, no recibirás nada.)
+
+- Obtener a Shino y Tenten: para obtener a estos personajes, debes conseguir el Secret Ninjutsu Catalog en un cofre en el Escondite de Orochimaru. Luego, sigue los pasos anteriores, sustituyendo la Flower por el Catalog, e Ino/Hinata por Shino/Tenten.
+
+También hay disponible un hack de ROM que permite usar esta alternativa sin cambiar el idioma del juego, y puede descargarse desde ROMhacking.net.
+
+
+=MENSAJES DE LA ACADEMIA NINJA=
+En el juego original, los mensajes de fans japoneses se encontraban repartidos por toda la Academia Ninja. En lugar de traducirlos directamente, aprovechamos la oportunidad para pedir a los miembros de nuestro servidor de Discord que enviaran sus propios mensajes, que pueden leerse interactuando con los pergaminos azules colgados en las paredes de varias salas.
 
                    *****************************************
-                   *              IV. Closing              *
+                   *              IV. Cierre               *
                    *****************************************
 
-Join our discord server to send us your questions, check out our other projects or even lend a hand in our mission to bring more anime games to the English-speaking fandom!
+Únete a nuestro servidor de Discord para enviarnos tus preguntas, echar un vistazo a nuestros otros proyectos o incluso echar una mano en nuestra misión de llevar más juegos de anime a la comunidad hispanohablante.
 https://discord.com/invite/UUF7Zbm
 
-We hope you enjoy!
+¡Esperamos que lo disfrutes!
 
                          ===========================
                                 PATCH CREDITS       
@@ -151,6 +151,9 @@ We hope you enjoy!
 =Translation=
  Ligudink
  PSXCraver
+
+=Spanish Port (ES)=
+ elmendezz
 
 =Proofreading=
  LaytonLoztew
