@@ -324,10 +324,10 @@
 <katsuyu>「ムフフフフ！　おんせんにくると|さっかだましいが　うなるわい」$$=<katsuyu>¡Jojojo! ¡Visitar las aguas termales|enciende mi corazón de escritor!$$#Jiraiya
 <katsuyu>「あー！　からだにしみる・・・|クイッといっぱい　やりたいねェ」$$=<katsuyu>Siento cómo el agua penetra en mi|cuerpo...$$#Tsunade
 <katsuyu>「きもちいいけど　このおゆ|ぜんぶスープだったら　しあわせなのに」$$=<katsuyu>¡Se siente bien, pero un manantial que|diera sopa sería mejor!$$#choji
-<katsuyu>「い・・・　いいおゆ・・・|ハダがきれいに　なるかなぁ・・・<red>♪<black>」$$=<katsuyu>E... Esto es agradable...|Me pregunto si ayudará a mi piel...<red>♪<black>$$#Hinata
-<katsuyu>「クーー！　オレのあついカラダに|おゆが　しみる！　これこそ　青春！！」$$=<katsuyu>¡El agua caliente empapa mi cuerpo|caliente! ¡Esto es el poder de la juventud!$$#Guy
+<katsuyu>「い・・・　いいおゆ・・・|ハダがきれいに　なるかなぁ・・・<red>♪<black>」$$=<katsuyu>E... Esto es agradable...|Me pregunto si ayuda a mi piel...<red>♪<black>$$#Hinata
+<katsuyu>「クーー！　オレのあついカラダに|おゆが　しみる！　これこそ　青春！！」$$=<katsuyu>¡El agua caliente empapa mi cuerpo|caliente! ¡Esto es la juventud!$$#Guy
 <katsuyu>「はぁ～・・・　つかれがとれるね|さーて　イチャパラ　イチャパラ・・・っと」$$=<katsuyu>Aaah, esto es vida... Ahora, ¿dónde|dejé Make-Out Paradise?$$#Kakashi
-<katsuyu>「おゆが　さらさらしてるじゃなーい！|おとめのおハダに　よさそうねー<red>♪<black>」$$=<katsuyu>¡El agua está tan limpia! Mi piel se|verá preciosa después de esto<red>♪<black>$$#Ino
+<katsuyu>「おゆが　さらさらしてるじゃなーい！|おとめのおハダに　よさそうねー<red>♪<black>」$$=<katsuyu>¡El agua está limpia! Mi piel se|verá preciosa después de esto<red>♪<black>$$#Ino
 ぜんいんの　スタミナと　チャクラが　かいふくした！$$=¡La estamina y el chakra de todos se restauraron!$$
 ボイス=Voz
 ＢＧＭ=BGM
