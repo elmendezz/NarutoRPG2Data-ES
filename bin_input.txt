@@ -181,7 +181,7 @@
 木ノ葉おんせん=　Aguas Termales de la Hoja
 下忍=下
 上忍=上
-連勝=Victorias#Consecutive
+連勝=Vic.#Consecutive
 中忍=中
 ？？？=???
 たいせんチーム=Equipo de combate
@@ -227,7 +227,7 @@
 <black>を　えとくした！$$= <black> ¡aprendido!$$#skill learn
 <katsuyu>「おつかれさん！」$$=<katsuyu>¡Buen trabajo!$$
 はレベルがあがった！$$= ¡subió de nivel!$$
-<u48>しょう　　　　<u49>はい=<u48>Victorias　<u49>Derrotas
+<u48>しょう　　　　<u49>はい=<u48>Triunfos　<u49>Derrotas
 <katsuyu>「よくやったな！」$$=<katsuyu>¡Bien hecho!$$
 を　<u48>こ|てにいれた！$$=  x<u48>|¡obtenido!$$
 しんきろく　たっせい！！=¡Nuevo récord logrado!!!
